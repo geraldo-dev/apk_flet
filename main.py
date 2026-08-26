@@ -11,13 +11,25 @@ def main(page: ft.Page):
 
     phrases = [
         "Você é capaz de conseguir!",
-        "Não desista dos seus objetivos.",
-        "Cada dia é uma nova oportunidade.",
-        "Acredite em você.",
-        "Pequenos passos também são progresso.",
-        "Continue, mesmo quando estiver difícil.",
-        "Seu esforço de hoje constrói seu amanhã.",
-        "Você consegue mais do que imagina.",
+    "Não desista dos seus objetivos.",
+    "Cada dia é uma nova oportunidade.",
+    "Acredite em você.",
+    "Pequenos passos também são progresso.",
+    "Continue, mesmo quando estiver difícil.",
+    "Seu esforço de hoje constrói seu amanhã.",
+    "Você consegue mais do que imagina.",
+    "Nunca é tarde para começar.",
+    "Confie no seu potencial.",
+    "Cada erro é uma oportunidade de aprender.",
+    "Mantenha o foco e siga em frente.",
+    "O sucesso começa com a decisão de tentar.",
+    "Você está mais perto do que imagina.",
+    "Tenha coragem para enfrentar os desafios.",
+    "Seu futuro depende das escolhas que você faz hoje.",
+    "Não tenha medo de recomeçar.",
+    "A persistência transforma sonhos em realidade.",
+    "Faça o seu melhor todos os dias.",
+    "Continue acreditando em você!"
     ]
 
     def generate_random_phrase(e):
